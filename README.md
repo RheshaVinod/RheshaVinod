@@ -5,17 +5,14 @@ MS Computer Science student at USC, building at the intersection of AI research 
 
 ---
 
-### What I'm working on
-- Explainability in medical vision-language models
-- Knowledge editing pipelines in LLMs
-- My personal portfolio
-
 ### What I'm exploring
+- Agentic AI
 - Multimodal AI systems
 - Scalable backend architecture and distributed systems
 - Making ML models more transparent and trustworthy
 
 ### Previously
+- Software Engineer Intern @SprintRay Inc. - Agentic AI , MCP
 - Software Engineer @ BT Group (Openreach) — microservices, Java, distributed systems
 - Intern @ Bosch Global Software Technologies — AI/ML mobile app (patent pending)
 
